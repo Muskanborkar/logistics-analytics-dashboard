@@ -45,25 +45,25 @@ powerbi-dashboard/
 
 ### 📈 Dashboard 1: Overview
 
-![Dashboard 1](screenshots/Screenshot 2026-04-09 111925.png)
+![Dashboard 1](screenshots/dashboard1.png)
 
 ---
 
 ### 📉 Dashboard 2: Drivers Overview
 
-![Dashboard 2](screenshots/Screenshot 2026-04-09 111940.png)
+![Dashboard 2](screenshots/dashboard2.png)
 
 ---
 
 ### 📊 Dashboard 3: Hub Overview
 
-![Dashboard 3](screenshots/Screenshot 2026-04-09 112027.png)
+![Dashboard 3](screenshots/dashboard3.png)
 
 ---
 
 ### 📌 Dashboard 4: Vehicles Overview
 
-![Dashboard 4](screenshots/Screenshot 2026-04-09 112052.png)
+![Dashboard 4](screenshots/dashboard4.png)
 
 ---
 
